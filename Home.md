@@ -2,19 +2,10 @@
 The CIF  Software Development Kit (SDK) for Python contains library code and examples designed to enable developers to build applications using CIF.
 
 # Installation
+```bash
+$ pip install 'cifsdk>=3.0.0a25'
+```
 
-## Ubuntu
-  ```bash
-  $ sudo apt-get install -y python-dev python-pip git
-  $ pip install 'cifsdk>=3.0.0a25'
-  ```
-## CentOS v 7
-  ```bash
-  $ yum -y update
-  $ sudo rpm -iUvh http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
-  $ sudo yum install -y gcc python-pip python-devel git libffi-devel openssl-devel python-virtualenvwrapper python-virtualenv
-  $ pip install 'cifsdk>=3.0.0a25'
-  ```
 # Examples
 ## Client
 ### Config
