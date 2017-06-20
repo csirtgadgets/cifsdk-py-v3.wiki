@@ -28,7 +28,7 @@ These plugins are minimal and run out of the box
 ### Search
   ```python
   import logging
-  from cifsdk.client import Client
+  from cifsdk.client.http import HTTP as Client
   from pprint import pprint
 
   cli = Client(token='1234',
@@ -50,7 +50,7 @@ These plugins are minimal and run out of the box
 ### Submit
    ```python
    import logging
-   from cifsdk.client import Client
+   from cifsdk.client.http import HTTP as Client
 
    data = '{"indicator":"example4.com","tlp":"amber","confidence":"8","tags":"malware","provider":"example.com","group":"everyone"}'
 
@@ -64,7 +64,7 @@ These plugins are minimal and run out of the box
 
 ### Ping
   ```python
-  from cifsdk.client import Client
+  from cifsdk.client.http import HTTP as Client
   ...
 
   ret = cli.ping()
