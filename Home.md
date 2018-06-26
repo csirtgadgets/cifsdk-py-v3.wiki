@@ -3,7 +3,7 @@ The CIF  Software Development Kit (SDK) for Python contains library code and exa
 
 # Installation
 ```bash
-$ pip install 'cifsdk>=3.0.0a25'
+$ pip install 'cifsdk>=3.0.0rc2,<4.0'
 ```
 
 # Examples
