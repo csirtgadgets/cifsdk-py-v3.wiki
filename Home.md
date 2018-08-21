@@ -47,7 +47,7 @@ These plugins are minimal and run out of the box
   pprint(ret)
   ```
 
-### Submit
+### Create
    ```python
    import logging
    from cifsdk.client.http import HTTP as Client
