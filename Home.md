@@ -58,7 +58,7 @@ These plugins are minimal and run out of the box
                remote='https://localhost',
                verify_ssl=False)
 
-   ret = cli.submit(data)
+   ret = cli.indicators_create(data)
    print("submission id: {0}".format(ret))
    ```
 
